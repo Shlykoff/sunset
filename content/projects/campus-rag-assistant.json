@@ -1,0 +1,35 @@
+{
+  "slug": "campus-rag-assistant",
+  "designator": "U6",
+  "category": "ai",
+  "status": "completed",
+  "level": "intermediate",
+  "year": "2025",
+  "tech": ["Python", "FastAPI", "pgvector", "Claude API", "Next.js"],
+  "repoUrl": "https://github.com/sunset-sejong/campus-rag-assistant",
+  "members": ["Yuna Kim", "Minji Lee", "Ethan Yoon"],
+  "relatedProjects": ["campus-event-matcher"],
+  "featured": true,
+  "en": {
+    "title": "Campus Handbook Assistant",
+    "summary": "A retrieval-augmented chat tool that answers questions about registration, graduation requirements, and department rules from official PDFs — with citations.",
+    "description": "Built after watching the same handbook questions get re-asked in every department group chat every semester. PDFs from the registrar's office are chunked, embedded, and indexed; a FastAPI backend retrieves relevant chunks and passes them to an LLM to generate an answer that always includes a citation back to the source document and page. If retrieval confidence is low, it says so rather than guessing.",
+    "architecture": "Document ingestion pipeline: PDF → text extraction → semantic chunking (~500 tokens, overlap 50) → embeddings stored in pgvector. Query path: user question → embedding → top-k retrieval → reranking → prompt assembly with citations → LLM generation. The frontend is a plain Next.js chat UI; there's no conversation memory across sessions by design, to keep answers grounded in the current question rather than drifting with chat history.",
+    "limitations": [
+      "Source PDFs are re-ingested manually when the registrar publishes updates — there's no automatic change detection yet.",
+      "Retrieval quality drops noticeably on tables and multi-column PDF layouts, which the chunker doesn't parse well.",
+      "Korean and English handbook versions are indexed separately and can occasionally give slightly different answers to the same question."
+    ]
+  },
+  "ko": {
+    "title": "캠퍼스 학사요람 어시스턴트",
+    "summary": "학사요람의 등록, 졸업 요건, 학과 규정 관련 질문에 공식 PDF를 근거로 출처와 함께 답변하는 RAG 기반 챗봇입니다.",
+    "description": "매 학기 같은 학사요람 질문이 각 학과 단체 채팅방에서 반복되는 것을 보고 만들었습니다. 학적팀 PDF를 청크로 나누고 임베딩해 인덱싱하며, FastAPI 백엔드가 관련 청크를 검색해 LLM에 전달하고, 항상 원본 문서와 페이지를 인용하는 답변을 생성합니다. 검색 신뢰도가 낮으면 추측하는 대신 그렇다고 명시합니다.",
+    "architecture": "문서 수집 파이프라인: PDF → 텍스트 추출 → 의미 단위 청킹(약 500 토큰, 50 오버랩) → pgvector에 임베딩 저장. 질의 경로: 사용자 질문 → 임베딩 → 상위 k개 검색 → 재순위화 → 인용을 포함한 프롬프트 구성 → LLM 생성. 프론트엔드는 평범한 Next.js 채팅 UI이며, 답변이 대화 기록에 따라 흔들리지 않고 현재 질문에 근거하도록 세션 간 대화 기억은 의도적으로 두지 않았습니다.",
+    "limitations": [
+      "학적팀이 자료를 갱신하면 수동으로 재수집해야 합니다 — 아직 자동 변경 감지 기능이 없습니다.",
+      "표와 다단 레이아웃이 있는 PDF에서는 청커가 잘 파싱하지 못해 검색 품질이 눈에 띄게 떨어집니다.",
+      "한국어판과 영어판 학사요람이 별도로 인덱싱되어 있어, 동일한 질문에 대해 답변이 약간 다르게 나오는 경우가 있습니다."
+    ]
+  }
+}

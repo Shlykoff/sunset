@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Jiho Park",
+    "role": { "en": "Robotics / Firmware", "ko": "로보틱스 / 펌웨어" },
+    "projects": ["autonomous-cart-robot", "ecg-shield", "sdr-lab-receiver"]
+  },
+  {
+    "name": "Sujin Oh",
+    "role": { "en": "Robotics / Controls", "ko": "로보틱스 / 제어" },
+    "projects": ["autonomous-cart-robot", "ecg-shield"]
+  },
+  {
+    "name": "Daniel Cho",
+    "role": { "en": "Embedded Systems", "ko": "임베디드 시스템" },
+    "projects": ["autonomous-cart-robot", "air-quality-mesh"]
+  },
+  {
+    "name": "Minji Lee",
+    "role": { "en": "Full-stack / Data", "ko": "풀스택 / 데이터" },
+    "projects": ["campus-event-matcher", "air-quality-mesh", "campus-rag-assistant"]
+  },
+  {
+    "name": "Ethan Yoon",
+    "role": { "en": "Backend / Infra", "ko": "백엔드 / 인프라" },
+    "projects": ["campus-event-matcher", "sdr-lab-receiver", "campus-rag-assistant"]
+  },
+  {
+    "name": "Yuna Kim",
+    "role": { "en": "Hardware / ML", "ko": "하드웨어 / ML" },
+    "projects": ["ecg-shield", "campus-rag-assistant"]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "slug": "air-quality-mesh",
+  "designator": "U4",
+  "category": "hardware",
+  "status": "archived",
+  "level": "beginner",
+  "year": "2023",
+  "tech": ["ESP32", "MQTT", "PMS5003", "LoRa"],
+  "repoUrl": "https://github.com/sunset-sejong/air-quality-mesh",
+  "members": ["Daniel Cho", "Minji Lee"],
+  "relatedProjects": ["ecg-shield"],
+  "en": {
+    "title": "Campus Air Quality Sensor Mesh",
+    "summary": "A small mesh of ESP32 nodes reading PM2.5 and CO2 across three engineering building floors, feeding a shared dashboard.",
+    "description": "Five nodes, each an ESP32 with a PMS5003 particulate sensor and an SCD30 CO2 sensor, published readings over MQTT to a Raspberry Pi broker. A basic Grafana dashboard showed readings per floor. It ran for about four months during a renovation period when air quality was a genuine concern, then was shelved once construction ended and the maintainers graduated.",
+    "architecture": "Each node polls its sensors every 60 seconds and publishes to a topic keyed by floor and room over Wi-Fi MQTT. A Mosquitto broker on a Raspberry Pi 3 persisted messages to a local InfluxDB instance, which Grafana read from directly. A LoRa fallback path was prototyped for one node to test range without Wi-Fi, but never rolled out to the rest.",
+    "limitations": [
+      "Archived: the hardware was decommissioned in 2024 and the dashboard is no longer running. This entry is kept for reference.",
+      "No calibration against a reference instrument — absolute PM2.5 values were approximate, useful mainly for relative trends.",
+      "Single point of failure at the Raspberry Pi broker; no redundancy was ever added."
+    ]
+  },
+  "ko": {
+    "title": "캠퍼스 대기질 센서 메시",
+    "summary": "공학관 3개 층에서 PM2.5와 CO2를 측정하는 ESP32 노드 소규모 메시로, 공유 대시보드에 데이터를 전송했습니다.",
+    "description": "각각 PMS5003 미세먼지 센서와 SCD30 CO2 센서를 탑재한 ESP32 노드 5대가 MQTT를 통해 Raspberry Pi 브로커로 측정값을 전송했습니다. 기본적인 Grafana 대시보드가 층별 측정값을 보여줬습니다. 리모델링 기간 동안 대기질이 실제로 우려되던 약 4개월간 운영되다가, 공사가 끝나고 운영진이 졸업하면서 보관 처리되었습니다.",
+    "architecture": "각 노드는 60초마다 센서를 폴링하고 Wi-Fi MQTT를 통해 층과 호실로 구분된 토픽에 값을 발행합니다. Raspberry Pi 3의 Mosquitto 브로커가 메시지를 로컬 InfluxDB 인스턴스에 저장했고, Grafana가 이를 직접 조회했습니다. Wi-Fi 없이 거리를 테스트하기 위해 노드 하나에 LoRa 폴백 경로를 시제품으로 만들었지만 나머지 노드에는 적용되지 않았습니다.",
+    "limitations": [
+      "보관됨: 하드웨어는 2024년에 철거되었고 대시보드도 더 이상 운영되지 않습니다. 이 항목은 기록용으로 남겨두었습니다.",
+      "기준 장비 대비 보정을 거치지 않아 PM2.5 절대값은 근사치이며, 주로 상대적 추세 파악에만 유용했습니다.",
+      "Raspberry Pi 브로커가 단일 장애점이었고 이중화는 끝내 추가되지 않았습니다."
+    ]
+  }
+}

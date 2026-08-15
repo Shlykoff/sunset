@@ -1,0 +1,34 @@
+{
+  "slug": "sdr-lab-receiver",
+  "designator": "U5",
+  "category": "hardware",
+  "status": "active",
+  "level": "advanced",
+  "year": "2025–present",
+  "tech": ["GNU Radio", "RTL-SDR", "Python", "FPGA"],
+  "repoUrl": "https://github.com/sunset-sejong/sdr-lab-receiver",
+  "members": ["Ethan Yoon", "Jiho Park"],
+  "relatedProjects": ["autonomous-cart-robot"],
+  "en": {
+    "title": "SDR Lab Receiver Bench",
+    "summary": "A shared software-defined radio bench built to teach signal processing hands-on, starting from RTL-SDR dongles and moving toward an FPGA front end.",
+    "description": "Phase one — done — wraps RTL-SDR dongles and GNU Radio flowgraphs into a set of lab exercises: AM/FM demodulation, basic spectrum analysis, and a simple ADS-B decoder for tracking aircraft near campus. Phase two, in progress, is replacing the RTL-SDR with a small FPGA-based front end to get wider bandwidth and lower latency, and is the part of the project currently active.",
+    "architecture": "Phase one runs entirely in GNU Radio Companion flowgraphs feeding Python/Qt GUI sinks, no custom hardware beyond the RTL-SDR dongle. Phase two adds an FPGA (iCE40-based dev board) doing initial downconversion and decimation in hardware, streaming decimated IQ samples to the host over USB for the same GNU Radio backend to consume — the software stack is being kept identical on purpose so the lab exercises don't have to be rewritten.",
+    "limitations": [
+      "Phase two FPGA front end is not yet functional end-to-end — downconversion works in simulation but hasn't been validated on real hardware.",
+      "Lab exercises assume Linux; Windows/macOS setup is undocumented and known to have driver issues with the RTL-SDR dongles.",
+      "No automated test bench yet — validation is currently done by comparing against a known-good commercial SDR by ear/eye."
+    ]
+  },
+  "ko": {
+    "title": "SDR 랩 리시버 벤치",
+    "summary": "RTL-SDR 동글로 시작해 FPGA 프론트엔드로 발전시키며 신호 처리를 직접 배우기 위해 만든 공유 SDR 실습 벤치입니다.",
+    "description": "완료된 1단계는 RTL-SDR 동글과 GNU Radio 플로우그래프를 AM/FM 복조, 기본 스펙트럼 분석, 캠퍼스 인근 항공기를 추적하는 간단한 ADS-B 디코더 등 일련의 실습 과제로 구성했습니다. 진행 중인 2단계는 더 넓은 대역폭과 낮은 지연을 위해 RTL-SDR을 소형 FPGA 기반 프론트엔드로 교체하는 작업이며, 현재 활발히 진행 중인 부분입니다.",
+    "architecture": "1단계는 RTL-SDR 동글 외에 별도 하드웨어 없이 GNU Radio Companion 플로우그래프가 Python/Qt GUI 싱크로 전부 처리됩니다. 2단계는 하드웨어에서 초기 다운컨버전과 데시메이션을 수행하는 FPGA(iCE40 기반 개발 보드)를 추가하고, 데시메이션된 IQ 샘플을 USB로 호스트에 전송해 동일한 GNU Radio 백엔드가 소비하도록 합니다 — 실습 과제를 다시 작성하지 않아도 되도록 소프트웨어 스택을 의도적으로 동일하게 유지하고 있습니다.",
+    "limitations": [
+      "2단계 FPGA 프론트엔드는 아직 엔드투엔드로 동작하지 않습니다 — 다운컨버전은 시뮬레이션에서는 동작하지만 실제 하드웨어에서 검증되지 않았습니다.",
+      "실습 과제는 Linux를 전제로 하며, Windows/macOS 설정은 문서화되어 있지 않고 RTL-SDR 동글 드라이버 문제가 알려져 있습니다.",
+      "자동화된 테스트 벤치가 아직 없어, 현재는 검증된 상용 SDR과 눈/귀로 비교하는 방식으로 검증하고 있습니다."
+    ]
+  }
+}

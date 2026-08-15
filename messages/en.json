@@ -1,0 +1,115 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "people": "People",
+    "timeline": "Timeline",
+    "about": "About",
+    "join": "Join"
+  },
+  "common": {
+    "searchPlaceholder": "Search projects…",
+    "viewProject": "View case study",
+    "repo": "Repository",
+    "members": "Members",
+    "relatedProjects": "Related projects",
+    "architecture": "Architecture",
+    "limitations": "Known limitations",
+    "technologies": "Technologies",
+    "description": "Implementation",
+    "summary": "Summary",
+    "status": "Status",
+    "category": "Category",
+    "level": "Level",
+    "allCategories": "All categories",
+    "allStatuses": "All statuses",
+    "allLevels": "All levels",
+    "noResults": "No projects match the current filters.",
+    "backToProjects": "Back to archive",
+    "statusValues": {
+      "active": "Active",
+      "completed": "Completed",
+      "archived": "Archived"
+    },
+    "categoryValues": {
+      "software": "Software",
+      "hardware": "Hardware",
+      "robotics": "Robotics",
+      "ai": "AI"
+    },
+    "levelValues": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    }
+  },
+  "home": {
+    "eyebrow": "SUNSET // ENGINEERING COLLECTIVE — SEJONG UNIV.",
+    "title": "An archive of things students at Sejong actually built.",
+    "subtitle": "SUNSET is an independent student engineering collective. No pitch decks — this is a working record of the software, hardware, and robotics projects that came out of it.",
+    "readingsTitle": "COLLECTIVE // READOUT",
+    "statProjects": "Logged projects",
+    "statMembers": "Active members",
+    "statActive": "In development",
+    "statFounded": "Operating since",
+    "featuredTitle": "FEATURED // BOARD",
+    "featuredSubtitle": "A sample of what's currently populating the archive.",
+    "viewAll": "View full archive"
+  },
+  "projects": {
+    "eyebrow": "ARCHIVE",
+    "title": "Project archive",
+    "subtitle": "Every project SUNSET has shipped, is shipping, or shelved — filterable by category, status, and level."
+  },
+  "projectDetail": {
+    "designatorLabel": "Component",
+    "notFoundTitle": "Project not found",
+    "notFoundBody": "This designator doesn't exist in the archive."
+  },
+  "people": {
+    "eyebrow": "ROSTER",
+    "title": "People",
+    "subtitle": "The students behind the projects. Roster is partial — most contributors prefer to stay off the record until a project ships.",
+    "roleLabel": "Role"
+  },
+  "timeline": {
+    "eyebrow": "LOG",
+    "title": "Timeline",
+    "subtitle": "A rough chronology of the collective — founding, milestones, project launches."
+  },
+  "about": {
+    "eyebrow": "ABOUT",
+    "title": "About SUNSET",
+    "body1": "SUNSET is an independent, student-run engineering collective based at Sejong University. We are not a club in the recruiting-poster sense — there's no membership fee, no mandatory attendance, and no marketing team. What we have is a shared workspace, a slow but steady stream of projects, and an archive.",
+    "body2": "This site exists to document that archive honestly: what got built, what worked, what didn't, and what's still in progress. Projects here range from finished, deployed systems to half-working prototypes that taught us something and got shelved. We'd rather show the real state of things than a highlight reel.",
+    "body3": "If you're a student at Sejong (or anywhere else, honestly) who wants to build something and doesn't mind other people reading your commit history later, see the Join page.",
+    "sectionValuesTitle": "How we work",
+    "value1Title": "Ship, then document",
+    "value1Body": "Projects get written up as case studies once there's something real to look at — not before.",
+    "value2Title": "No gatekeeping on skill level",
+    "value2Body": "Beginner-level projects are tagged as such, not hidden. Everyone starts somewhere.",
+    "value3Title": "Archive over marketing",
+    "value3Body": "Limitations and dead ends are documented alongside the wins."
+  },
+  "join": {
+    "eyebrow": "JOIN",
+    "title": "Join the collective",
+    "body1": "SUNSET is open to Sejong University students across departments — you don't need to be in a CS or engineering major to get involved. What matters is that you want to build something and can commit a few hours a week.",
+    "body2": "There's no formal application. Reach out, tell us what you're interested in (or what you want to learn), and we'll point you at a project or help you start one.",
+    "contactLabel": "Contact",
+    "contactValue": "sunset.sejong@example.edu",
+    "meetLabel": "Regular meetup",
+    "meetValue": "Thursdays, 19:00 — Engineering Bldg., Room 412",
+    "requirementsTitle": "What we ask",
+    "requirement1": "Currently enrolled at Sejong University (any year, any major)",
+    "requirement2": "Willingness to have your work reviewed and documented in the open",
+    "requirement3": "No prior portfolio required for hardware/software tracks; robotics track prefers some prior project experience"
+  },
+  "footer": {
+    "tagline": "Independent student engineering collective, Sejong University.",
+    "rights": "Demo / MVP build. Not an official university organization."
+  },
+  "languageSwitcher": {
+    "label": "Language"
+  }
+}

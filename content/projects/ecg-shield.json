@@ -1,0 +1,35 @@
+{
+  "slug": "ecg-shield",
+  "designator": "U3",
+  "category": "hardware",
+  "status": "completed",
+  "level": "advanced",
+  "year": "2024",
+  "tech": ["KiCad", "STM32", "AD8232", "SPI", "C"],
+  "repoUrl": "https://github.com/sunset-sejong/ecg-shield",
+  "members": ["Sujin Oh", "Jiho Park", "Yuna Kim"],
+  "relatedProjects": ["air-quality-mesh"],
+  "featured": true,
+  "en": {
+    "title": "Open ECG Shield",
+    "summary": "An open-hardware single-lead ECG shield built around the AD8232 analog front end, designed for STM32 Nucleo boards.",
+    "description": "This started as a way to get biomedical-adjacent hardware experience without needing lab-grade equipment. The shield carries an AD8232 analog front end, RA/LA/RL electrode leads, and an onboard 12-bit ADC readout path into an STM32 Nucleo board over SPI. Firmware samples at 250 Hz, applies a simple moving-average filter, and streams raw samples over USB serial to a small Python plotting script — there's no onboard display or storage.",
+    "architecture": "Signal path: electrodes → AD8232 analog front end (with right-leg drive for noise rejection) → STM32 internal ADC → DMA buffer → USB CDC serial. The board is a two-layer design in KiCad, deliberately kept simple to stay hand-solderable. All KiCad source files and the Gerbers used for the fabricated batch are in the repository.",
+    "limitations": [
+      "This is explicitly not a medical device — no regulatory testing, no clinical validation. It's an educational instrumentation board.",
+      "Single-lead only; multi-lead would require a redesign of the analog front end section.",
+      "No onboard storage or display — a host computer is required for every session."
+    ]
+  },
+  "ko": {
+    "title": "오픈 ECG 실드",
+    "summary": "AD8232 아날로그 프론트엔드를 기반으로 한 오픈 하드웨어 단일 리드 ECG 실드로, STM32 Nucleo 보드용으로 설계되었습니다.",
+    "description": "실험실급 장비 없이 바이오메디컬에 가까운 하드웨어 경험을 쌓아보자는 목적으로 시작했습니다. 이 실드는 AD8232 아날로그 프론트엔드와 RA/LA/RL 전극 리드를 탑재하고, SPI를 통해 STM32 Nucleo 보드로 12비트 ADC 신호를 전달합니다. 펌웨어는 250Hz로 샘플링하고 간단한 이동평균 필터를 적용한 뒤, USB 시리얼로 원시 샘플을 작은 Python 플로팅 스크립트에 전송합니다 — 온보드 디스플레이나 저장 장치는 없습니다.",
+    "architecture": "신호 경로: 전극 → AD8232 아날로그 프론트엔드(노이즈 억제를 위한 right-leg drive 포함) → STM32 내장 ADC → DMA 버퍼 → USB CDC 시리얼. 보드는 KiCad로 설계된 2층 기판이며, 직접 납땜이 가능하도록 의도적으로 단순하게 설계했습니다. 제작에 사용한 모든 KiCad 소스 파일과 거버 파일이 저장소에 포함되어 있습니다.",
+    "limitations": [
+      "명백히 의료기기가 아닙니다 — 규제 테스트나 임상 검증을 거치지 않은 교육용 계측 보드입니다.",
+      "단일 리드만 지원하며, 다중 리드를 지원하려면 아날로그 프론트엔드 부분을 재설계해야 합니다.",
+      "온보드 저장 장치나 디스플레이가 없어 사용할 때마다 호스트 컴퓨터가 필요합니다."
+    ]
+  }
+}

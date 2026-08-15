@@ -1,0 +1,79 @@
+[
+  {
+    "date": "2023-03",
+    "en": {
+      "title": "SUNSET founded",
+      "body": "Started informally by five students who wanted lab access outside of coursework. First workspace was a shared corner of a robotics lab."
+    },
+    "ko": {
+      "title": "SUNSET 창립",
+      "body": "수업 외 시간에도 실험실을 쓰고 싶었던 학생 5명이 비공식적으로 시작했습니다. 첫 작업 공간은 로보틱스 랩 한쪽 구석이었습니다."
+    }
+  },
+  {
+    "date": "2023-06",
+    "en": {
+      "title": "Air Quality Mesh deployed",
+      "body": "First hardware project shipped: a 5-node sensor mesh across the engineering building, running during a renovation period."
+    },
+    "ko": {
+      "title": "대기질 센서 메시 배포",
+      "body": "첫 하드웨어 프로젝트 출시: 공학관 리모델링 기간 동안 운영된 5노드 센서 메시입니다."
+    }
+  },
+  {
+    "date": "2024-02",
+    "en": {
+      "title": "Regular meetup space secured",
+      "body": "Got a standing room booking for Thursday evenings — the first time the group had a predictable, recurring space."
+    },
+    "ko": {
+      "title": "정기 모임 공간 확보",
+      "body": "매주 목요일 저녁 고정 회의실을 예약할 수 있게 되어, 처음으로 예측 가능한 정기 공간이 생겼습니다."
+    }
+  },
+  {
+    "date": "2024-05",
+    "en": {
+      "title": "ECG Shield fabricated",
+      "body": "First externally fabricated PCB batch (JLCPCB), after a year of breadboard-only hardware projects."
+    },
+    "ko": {
+      "title": "ECG 실드 제작",
+      "body": "1년간 브레드보드로만 진행하던 하드웨어 프로젝트에서 벗어나, 처음으로 외부 업체(JLCPCB)를 통해 PCB를 제작했습니다."
+    }
+  },
+  {
+    "date": "2024-11",
+    "en": {
+      "title": "Campus Event Matcher launched",
+      "body": "First software project used outside the group — adopted by three student clubs to replace a shared spreadsheet."
+    },
+    "ko": {
+      "title": "캠퍼스 이벤트 매칭 서비스 출시",
+      "body": "그룹 밖에서 처음 사용된 소프트웨어 프로젝트로, 세 개 동아리가 공유 스프레드시트 대신 채택했습니다."
+    }
+  },
+  {
+    "date": "2025-04",
+    "en": {
+      "title": "Campus Handbook Assistant shipped",
+      "body": "First project using an LLM in production, built to cut down on repeated handbook questions in department chats."
+    },
+    "ko": {
+      "title": "캠퍼스 학사요람 어시스턴트 출시",
+      "body": "학과 채팅방에서 반복되는 학사요람 질문을 줄이기 위해 만든, 처음으로 LLM을 실서비스에 적용한 프로젝트입니다."
+    }
+  },
+  {
+    "date": "2025-09",
+    "en": {
+      "title": "Cart robot + SDR bench in active development",
+      "body": "Two concurrent hardware-heavy projects currently running — largest simultaneous project load the group has taken on."
+    },
+    "ko": {
+      "title": "카트 로봇 + SDR 벤치 개발 진행 중",
+      "body": "현재 두 개의 하드웨어 중심 프로젝트가 동시에 진행 중이며, 그룹 역사상 가장 많은 동시 프로젝트 규모입니다."
+    }
+  }
+]

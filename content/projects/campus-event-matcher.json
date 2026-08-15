@@ -1,0 +1,35 @@
+{
+  "slug": "campus-event-matcher",
+  "designator": "U2",
+  "category": "software",
+  "status": "completed",
+  "level": "intermediate",
+  "year": "2024",
+  "tech": ["Next.js", "PostgreSQL", "Prisma", "TypeScript", "Vercel"],
+  "repoUrl": "https://github.com/sunset-sejong/campus-event-matcher",
+  "members": ["Minji Lee", "Ethan Yoon"],
+  "relatedProjects": ["campus-rag-assistant"],
+  "featured": true,
+  "en": {
+    "title": "Campus Event Matcher",
+    "summary": "A service that matches students to campus club events based on stated interests instead of a flat calendar feed.",
+    "description": "Clubs post events through a simple form; students set a short list of interest tags once. The matcher ranks upcoming events per student using tag overlap plus a recency-weighted score, and sends a weekly digest email. It replaced a shared spreadsheet that three different clubs were independently maintaining and constantly out of sync with each other.",
+    "architecture": "Next.js App Router serves both the club-facing submission form and the student-facing digest preview. Postgres (hosted on Neon) stores events, tags, and subscriptions, accessed through Prisma. A weekly Vercel Cron job computes matches and triggers digest emails via Resend. There's no real-time notification path — everything is batched weekly by design, to avoid becoming another source of noise.",
+    "limitations": [
+      "Matching is pure tag-overlap scoring — no collaborative filtering, so cold-start users with few tags get generic results.",
+      "No mobile app; the web form is usable on mobile but not optimized for it.",
+      "Club organizers can't edit an event after publishing without emailing an admin — the edit flow was never built."
+    ]
+  },
+  "ko": {
+    "title": "캠퍼스 이벤트 매칭 서비스",
+    "summary": "단순 캘린더 피드 대신, 학생이 설정한 관심사를 기준으로 동아리 행사를 매칭해주는 서비스입니다.",
+    "description": "동아리는 간단한 폼으로 행사를 등록하고, 학생은 관심 태그를 한 번만 설정합니다. 매칭 엔진은 태그 중복도와 최신성 가중치를 조합해 학생별로 다가오는 행사 순위를 매기고, 매주 요약 이메일을 발송합니다. 이전에는 세 개 동아리가 각자 스프레드시트를 관리하며 계속 정보가 어긋나던 상황을 대체했습니다.",
+    "architecture": "Next.js App Router가 동아리용 등록 폼과 학생용 다이제스트 미리보기를 함께 제공합니다. Postgres(Neon 호스팅)가 Prisma를 통해 이벤트, 태그, 구독 정보를 저장합니다. 매주 실행되는 Vercel Cron 작업이 매칭을 계산하고 Resend로 다이제스트 이메일을 발송합니다. 실시간 알림 경로는 의도적으로 없으며, 또 다른 소음거리가 되지 않도록 모든 것을 주간 배치로 처리합니다.",
+    "limitations": [
+      "순수 태그 중복도 기반 점수만 사용하며 협업 필터링이 없어, 태그가 적은 초기 사용자는 결과가 일반적일 수밖에 없습니다.",
+      "모바일 앱은 없으며, 웹 폼은 모바일에서 사용은 가능하지만 최적화되어 있지 않습니다.",
+      "동아리 운영진이 게시 후 행사를 수정하려면 관리자에게 이메일을 보내야 합니다 — 수정 기능은 아직 구현되지 않았습니다."
+    ]
+  }
+}
