@@ -1,7 +1,9 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
+import { pageMetadata } from "@/lib/metadata";
 import {
   getAllProjects,
   getProjectBySlug,
@@ -18,6 +20,29 @@ export function generateStaticParams() {
   );
 }
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const project = getProjectBySlug(slug);
+
+  if (!project) {
+    const t = await getTranslations({ locale, namespace: "projectDetail" });
+    return { title: t("notFoundTitle") };
+  }
+
+  const content = project[locale as Locale];
+
+  return pageMetadata({
+    locale: locale as Locale,
+    path: `/projects/${project.slug}`,
+    title: content.title,
+    description: content.summary,
+  });
+}
+
 export default async function ProjectDetailPage({
   params,
 }: {
@@ -31,7 +56,7 @@ export default async function ProjectDetailPage({
 
   const t = await getTranslations("common");
   const td = await getTranslations("projectDetail");
-  const content = project[locale as "en" | "ko"];
+  const content = project[locale as Locale];
   const related = getRelatedProjects(project);
 
   return (

@@ -6,7 +6,6 @@
   "level": "intermediate",
   "year": "2025",
   "tech": ["Python", "FastAPI", "pgvector", "Claude API", "Next.js"],
-  "repoUrl": "https://github.com/sunset-sejong/campus-rag-assistant",
   "members": ["Yuna Kim", "Minji Lee", "Ethan Yoon"],
   "relatedProjects": ["campus-event-matcher"],
   "featured": true,

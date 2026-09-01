@@ -6,7 +6,6 @@
   "level": "intermediate",
   "year": "2024",
   "tech": ["Next.js", "PostgreSQL", "Prisma", "TypeScript", "Vercel"],
-  "repoUrl": "https://github.com/sunset-sejong/campus-event-matcher",
   "members": ["Minji Lee", "Ethan Yoon"],
   "relatedProjects": ["campus-rag-assistant"],
   "featured": true,

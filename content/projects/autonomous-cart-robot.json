@@ -6,7 +6,6 @@
   "level": "advanced",
   "year": "2025–present",
   "tech": ["ROS2", "C++", "Nav2", "LiDAR", "Raspberry Pi 4"],
-  "repoUrl": "https://github.com/sunset-sejong/autonomous-cart-robot",
   "members": ["Jiho Park", "Sujin Oh", "Daniel Cho"],
   "relatedProjects": ["sdr-lab-receiver"],
   "featured": true,

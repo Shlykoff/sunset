@@ -1,4 +1,19 @@
 {
+  "meta": {
+    "siteName": "SUNSET",
+    "defaultTitle": "SUNSET // Engineering Collective — Sejong University",
+    "defaultDescription": "An independent student engineering collective at Sejong University. A working archive of software, hardware, and robotics projects — documented with their limitations, not just their results.",
+    "projectsTitle": "Project archive",
+    "projectsDescription": "Every project SUNSET has shipped, is shipping, or shelved — filterable by category, status, and level.",
+    "peopleTitle": "People",
+    "peopleDescription": "The students behind SUNSET's software, hardware, and robotics projects.",
+    "timelineTitle": "Timeline",
+    "timelineDescription": "A chronology of the collective — founding, milestones, and project launches.",
+    "aboutTitle": "About",
+    "aboutDescription": "What SUNSET is, how we work, and why the archive documents dead ends alongside the wins.",
+    "joinTitle": "Join",
+    "joinDescription": "How to get involved with SUNSET — open to Sejong University students of any year and any major."
+  },
   "nav": {
     "home": "Home",
     "projects": "Projects",
@@ -25,6 +40,7 @@
     "allStatuses": "All statuses",
     "allLevels": "All levels",
     "noResults": "No projects match the current filters.",
+    "clearFilters": "Clear filters",
     "backToProjects": "Back to archive",
     "statusValues": {
       "active": "Active",
@@ -104,6 +120,13 @@
     "requirement1": "Currently enrolled at Sejong University (any year, any major)",
     "requirement2": "Willingness to have your work reviewed and documented in the open",
     "requirement3": "No prior portfolio required for hardware/software tracks; robotics track prefers some prior project experience"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Signal lost",
+    "body": "This route isn't in the archive. The link may be out of date, or the page may have been moved.",
+    "backHome": "Back to home",
+    "browseArchive": "Browse the archive"
   },
   "footer": {
     "tagline": "Independent student engineering collective, Sejong University.",

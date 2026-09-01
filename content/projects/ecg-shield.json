@@ -6,7 +6,6 @@
   "level": "advanced",
   "year": "2024",
   "tech": ["KiCad", "STM32", "AD8232", "SPI", "C"],
-  "repoUrl": "https://github.com/sunset-sejong/ecg-shield",
   "members": ["Sujin Oh", "Jiho Park", "Yuna Kim"],
   "relatedProjects": ["air-quality-mesh"],
   "featured": true,

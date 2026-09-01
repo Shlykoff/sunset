@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono, Inter } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { routing } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
+import { pageMetadata, SITE_URL } from "@/lib/metadata";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import "../globals.css";
@@ -27,14 +29,33 @@ const inter = Inter({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: "SUNSET // Engineering Collective — Sejong University",
-  description:
-    "Independent student engineering collective at Sejong University. An archive of software, hardware, and robotics projects.",
-};
-
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+
+  return {
+    ...pageMetadata({
+      locale: locale as Locale,
+      title: { absolute: t("defaultTitle") },
+      description: t("defaultDescription"),
+    }),
+    metadataBase: new URL(SITE_URL),
+    applicationName: t("siteName"),
+    // `default` covers the home page, which sets no title of its own;
+    // `template` wraps the plain string titles the other pages export.
+    title: {
+      default: t("defaultTitle"),
+      template: `%s // ${t("siteName")}`,
+    },
+  };
 }
 
 export default async function LocaleLayout({
@@ -49,6 +70,8 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) {
     notFound();
   }
+
+  setRequestLocale(locale);
 
   return (
     <html lang={locale} className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} ${inter.variable}`}>

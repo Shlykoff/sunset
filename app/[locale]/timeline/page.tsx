@@ -1,5 +1,24 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { type Locale } from "@/i18n/routing";
+import { pageMetadata } from "@/lib/metadata";
 import timeline from "@/content/timeline.json";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+
+  return pageMetadata({
+    locale: locale as Locale,
+    path: "/timeline",
+    title: t("timelineTitle"),
+    description: t("timelineDescription"),
+  });
+}
 
 export default async function TimelinePage({
   params,

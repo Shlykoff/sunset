@@ -1,4 +1,23 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { type Locale } from "@/i18n/routing";
+import { pageMetadata } from "@/lib/metadata";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+
+  return pageMetadata({
+    locale: locale as Locale,
+    path: "/join",
+    title: t("joinTitle"),
+    description: t("joinDescription"),
+  });
+}
 
 export default async function JoinPage({
   params,

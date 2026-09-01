@@ -1,7 +1,26 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { type Locale } from "@/i18n/routing";
+import { pageMetadata } from "@/lib/metadata";
 import { Link } from "@/i18n/navigation";
 import people from "@/content/people.json";
 import { getProjectBySlug } from "@/lib/projects";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta" });
+
+  return pageMetadata({
+    locale: locale as Locale,
+    path: "/people",
+    title: t("peopleTitle"),
+    description: t("peopleDescription"),
+  });
+}
 
 export default async function PeoplePage({
   params,

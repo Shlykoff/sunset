@@ -1,4 +1,19 @@
 {
+  "meta": {
+    "siteName": "SUNSET",
+    "defaultTitle": "SUNSET // 엔지니어링 콜렉티브 — 세종대학교",
+    "defaultDescription": "세종대학교의 독립 학생 엔지니어링 그룹입니다. 소프트웨어·하드웨어·로보틱스 프로젝트를 결과뿐 아니라 한계까지 함께 기록한 아카이브입니다.",
+    "projectsTitle": "프로젝트 아카이브",
+    "projectsDescription": "SUNSET이 완료했거나, 진행 중이거나, 보류한 모든 프로젝트 — 분야·상태·난이도로 필터링할 수 있습니다.",
+    "peopleTitle": "구성원",
+    "peopleDescription": "SUNSET의 소프트웨어·하드웨어·로보틱스 프로젝트를 만든 학생들입니다.",
+    "timelineTitle": "타임라인",
+    "timelineDescription": "그룹의 연대기 — 창립, 주요 이정표, 프로젝트 출시 기록입니다.",
+    "aboutTitle": "소개",
+    "aboutDescription": "SUNSET이 어떤 그룹이고, 어떻게 일하며, 왜 성과와 함께 실패까지 기록하는지에 대해.",
+    "joinTitle": "가입",
+    "joinDescription": "SUNSET에 참여하는 방법 — 학년과 전공에 관계없이 세종대학교 학생이라면 누구나 환영합니다."
+  },
   "nav": {
     "home": "홈",
     "projects": "프로젝트",
@@ -25,6 +40,7 @@
     "allStatuses": "전체 상태",
     "allLevels": "전체 난이도",
     "noResults": "조건에 맞는 프로젝트가 없습니다.",
+    "clearFilters": "필터 초기화",
     "backToProjects": "아카이브로 돌아가기",
     "statusValues": {
       "active": "진행 중",
@@ -104,6 +120,13 @@
     "requirement1": "세종대학교 재학생 (학년·전공 무관)",
     "requirement2": "작업물이 공개적으로 검토·기록되는 것에 동의",
     "requirement3": "소프트웨어/하드웨어 트랙은 포트폴리오 불필요, 로보틱스 트랙은 이전 프로젝트 경험을 선호"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "신호 없음",
+    "body": "요청하신 경로가 아카이브에 없습니다. 링크가 오래되었거나 페이지가 이동되었을 수 있습니다.",
+    "backHome": "홈으로",
+    "browseArchive": "아카이브 보기"
   },
   "footer": {
     "tagline": "세종대학교 독립 학생 엔지니어링 그룹.",

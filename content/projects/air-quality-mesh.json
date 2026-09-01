@@ -6,7 +6,6 @@
   "level": "beginner",
   "year": "2023",
   "tech": ["ESP32", "MQTT", "PMS5003", "LoRa"],
-  "repoUrl": "https://github.com/sunset-sejong/air-quality-mesh",
   "members": ["Daniel Cho", "Minji Lee"],
   "relatedProjects": ["ecg-shield"],
   "en": {
