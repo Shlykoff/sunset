@@ -32,7 +32,9 @@ Drop a new JSON file in `content/projects/` following the shape of an existing o
 
 ## Deploy
 
-The canonical origin used for absolute URLs (Open Graph, hreflang, sitemap) comes from `NEXT_PUBLIC_SITE_URL`, falling back to Vercel's production domain. Set it only if the site moves to a custom domain.
+The site is served from `sunset.shlykoff.com`. The canonical origin used for absolute URLs (Open Graph, hreflang, sitemap) comes from `NEXT_PUBLIC_SITE_URL`, set on the Vercel project; the literal in `lib/metadata.ts` is the fallback for builds that run without it. Nothing needs to be set locally.
+
+Pushing to `main` is what deploys — see `.github/workflows/ci.yml`.
 
 ```bash
 npx vercel --prod
