@@ -7,6 +7,7 @@ import { routing, type Locale } from "@/i18n/routing";
 import { pageMetadata, SITE_URL } from "@/lib/metadata";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import { Analytics } from "@/components/analytics";
 import "../globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -89,6 +90,7 @@ export default async function LocaleLayout({
           </main>
           <SiteFooter />
         </NextIntlClientProvider>
+        <Analytics />
       </body>
     </html>
   );
