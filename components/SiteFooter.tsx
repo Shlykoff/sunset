@@ -10,7 +10,12 @@ export default function SiteFooter() {
           <p className="font-display text-sm text-text">SUNSET</p>
           <p className="mt-1 font-mono text-xs text-text-muted">{t("tagline")}</p>
         </div>
-        <p className="font-mono text-[11px] text-text-muted">{t("rights")}</p>
+        <div className="flex flex-col gap-1 sm:items-end">
+          <p className="font-mono text-[11px] text-text-muted">{t("rights")}</p>
+          <a href="https://shlykoff.com" className="font-mono text-[11px] text-text-muted hover:text-text">
+            Made by Shlykoff Coding
+          </a>
+        </div>
       </div>
     </footer>
   );
