@@ -12,7 +12,9 @@
     "aboutTitle": "소개",
     "aboutDescription": "SUNSET이 어떤 그룹이고, 어떻게 일하며, 왜 성과와 함께 실패까지 기록하는지에 대해.",
     "joinTitle": "가입",
-    "joinDescription": "SUNSET에 참여하는 방법 — 학년과 전공에 관계없이 세종대학교 학생이라면 누구나 환영합니다."
+    "joinDescription": "SUNSET에 참여하는 방법 — 학년과 전공에 관계없이 세종대학교 학생이라면 누구나 환영합니다.",
+    "privacyTitle": "개인정보처리방침",
+    "privacyDescription": "SUNSET 데모 웹사이트가 수집하는 정보와 제공받는 곳을 안내합니다."
   },
   "nav": {
     "home": "홈",
@@ -130,9 +132,28 @@
   },
   "footer": {
     "tagline": "세종대학교 독립 학생 엔지니어링 그룹.",
-    "rights": "데모 / MVP 빌드입니다. 대학교 공식 조직이 아닙니다."
+    "rights": "데모 / MVP 빌드입니다. 대학교 공식 조직이 아닙니다.",
+    "privacy": "개인정보처리방침"
   },
   "languageSwitcher": {
     "label": "언어"
+  },
+  "privacy": {
+    "title": "개인정보처리방침",
+    "updated": "시행일: 2026년 12월 30일",
+    "intro": "이 방침은 데모 웹사이트 sunset.shlykoff.com에 적용됩니다.",
+    "collectTitle": "사이트가 수집하는 정보",
+    "collectBody": "이 사이트에는 계정도 입력 양식도 없습니다. NEXT_LOCALE이라는 쿠키가 브라우저를 닫을 때까지 선택한 언어를 기억할 수 있습니다.",
+    "whoTitle": "운영자",
+    "whoBody": "Shlykoff Coding LLC, 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA. 문의: <email>contact@shlykoff.com</email>.",
+    "analyticsTitle": "방문 분석",
+    "analyticsBody": "방문 수를 파악하기 위해 Google Analytics를 사용합니다. Google은 페이지 주소, 이전에 방문한 페이지, 브라우저와 기기 정보, IP 주소를 받으며 IP 주소로 대략적인 위치를 추정합니다. Google Analytics는 방문을 구분하기 위해 쿠키를 설정합니다. 유럽연합(EU), 유럽경제지역(EEA), 영국, 스위스의 방문자에게는 쿠키 없이 작동합니다. 이 데이터는 광고에 사용하지 않습니다.",
+    "analyticsOptOut": "<google>Google의 데이터 사용 방식</google>. 브라우저 설정이나 <optout>Google 애널리틱스 차단 부가 기능</optout>으로 수집을 막을 수 있습니다.",
+    "hostingTitle": "호스팅",
+    "hostingBody": "이 사이트는 Vercel에서 호스팅합니다. Vercel은 IP 주소와 요청 정보를 받아 기술 로그를 보관합니다. <vercel>Vercel 개인정보처리방침</vercel>.",
+    "rightsTitle": "이용자의 권리",
+    "rightsBody": "우리는 이용자의 데이터를 판매하지 않습니다. 서비스 제공업체는 미국 및 다른 국가에서 데이터를 처리할 수 있습니다. 우리가 보관 중인 본인 정보를 확인하거나 정정·삭제를 요청하려면 <email>contact@shlykoff.com</email>으로 연락해 주세요. 거주 국가의 개인정보 보호 감독기관에 민원을 제기할 수도 있습니다.",
+    "changesTitle": "방침 변경",
+    "changesBody": "방침이 바뀌면 이 페이지와 날짜를 업데이트합니다."
   }
 }

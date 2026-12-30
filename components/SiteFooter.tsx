@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 export default function SiteFooter() {
   const t = useTranslations("footer");
@@ -15,6 +16,9 @@ export default function SiteFooter() {
           <a href="https://shlykoff.com" className="font-mono text-[11px] text-text-muted hover:text-text">
             Made by Shlykoff Coding
           </a>
+          <Link href="/privacy" className="font-mono text-[11px] text-text-muted hover:text-text">
+            {t("privacy")}
+          </Link>
         </div>
       </div>
     </footer>

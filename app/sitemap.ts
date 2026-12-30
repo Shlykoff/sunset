@@ -3,7 +3,7 @@ import { routing } from "@/i18n/routing";
 import { getAllProjects } from "@/lib/projects";
 import { SITE_URL } from "@/lib/metadata";
 
-const STATIC_PATHS = ["", "/projects", "/people", "/timeline", "/about", "/join"];
+const STATIC_PATHS = ["", "/projects", "/people", "/timeline", "/about", "/join", "/privacy"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [

@@ -12,7 +12,9 @@
     "aboutTitle": "About",
     "aboutDescription": "What SUNSET is, how we work, and why the archive documents dead ends alongside the wins.",
     "joinTitle": "Join",
-    "joinDescription": "How to get involved with SUNSET — open to Sejong University students of any year and any major."
+    "joinDescription": "How to get involved with SUNSET — open to Sejong University students of any year and any major.",
+    "privacyTitle": "Privacy policy",
+    "privacyDescription": "What the SUNSET demo website collects and who receives it."
   },
   "nav": {
     "home": "Home",
@@ -130,9 +132,28 @@
   },
   "footer": {
     "tagline": "Independent student engineering collective, Sejong University.",
-    "rights": "Demo / MVP build. Not an official university organization."
+    "rights": "Demo / MVP build. Not an official university organization.",
+    "privacy": "Privacy policy"
   },
   "languageSwitcher": {
     "label": "Language"
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Effective December 30, 2026",
+    "intro": "This policy covers the demo website sunset.shlykoff.com.",
+    "collectTitle": "What the site collects",
+    "collectBody": "The site has no accounts and no forms. A cookie named NEXT_LOCALE may remember your language until you close the browser.",
+    "whoTitle": "Who we are",
+    "whoBody": "Shlykoff Coding LLC, 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA. Contact: <email>contact@shlykoff.com</email>.",
+    "analyticsTitle": "Analytics",
+    "analyticsBody": "We use Google Analytics to count visits. Google receives the address of the page, the page you came from, details of your browser and device, and your IP address, from which it derives an approximate location. Google Analytics sets cookies to tell visits apart. For visitors from the EU, EEA, United Kingdom and Switzerland it works without cookies. We do not use it for advertising.",
+    "analyticsOptOut": "<google>How Google uses this data</google>. You can block it in your browser or with <optout>Google's opt-out add-on</optout>.",
+    "hostingTitle": "Hosting",
+    "hostingBody": "The site is hosted by Vercel, which receives your IP address and request details and keeps technical logs. <vercel>Vercel privacy policy</vercel>.",
+    "rightsTitle": "Your rights",
+    "rightsBody": "We do not sell your data. Our service providers may process it in the United States and other countries. You can ask what we hold about you and ask us to correct or delete it: write to <email>contact@shlykoff.com</email>. You can also complain to your local data protection authority.",
+    "changesTitle": "Changes",
+    "changesBody": "If this policy changes, we update this page and its date."
   }
 }
